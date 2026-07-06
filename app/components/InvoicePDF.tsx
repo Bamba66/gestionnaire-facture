@@ -72,10 +72,10 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                             <div>
                                 <div className='flex items-center'>
 
-                                    <div className='bg-accent-content text-accent  rounded-full p-2'>
-                                        <Layers className='h-6 w-6' />
+                                    <div className='text-accent  p-2'>
+                                        <img src="/images/logo1.jpeg" alt="logo" className="h-16 w-16 object-contain" />
                                     </div>
-                                    <span className='ml-3 font-bold text-2xl italic'>
+                                    <span className='ml-3 font-bold text-1.5xl italic'>
                                         Salam Staff<span className='text-accent'> et Décoration</span>
                                     </span>
                                 </div>
