@@ -76,7 +76,7 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                                         <Layers className='h-6 w-6' />
                                     </div>
                                     <span className='ml-3 font-bold text-2xl italic'>
-                                        In<span className='text-accent'>Voice</span>
+                                        Salam Staff<span className='text-accent'> et Décoration</span>
                                     </span>
                                 </div>
                             </div>
@@ -128,8 +128,8 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                                         <td>{index + 1}</td>
                                         <td>{ligne.description}</td>
                                         <td>{ligne.quantity}</td>
-                                        <td>{ligne.unitPrice.toFixed(2)} €</td>
-                                        <td>{(ligne.quantity * ligne.unitPrice).toFixed(2)} €</td>
+                                        <td>{ligne.unitPrice.toFixed(2)} FCFA</td>
+                                        <td>{(ligne.quantity * ligne.unitPrice).toFixed(2)} FCFA</td>
                                     </tr>
                                 ))}
                             </tbody>
@@ -142,7 +142,7 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                                 Total Hors Taxes
                             </div>
                             <div>
-                                {totals.totalHT.toFixed(2)} €
+                                {totals.totalHT.toFixed(2)} FCFA
                             </div>
                         </div>
 
@@ -152,7 +152,7 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                                     TVA {invoice.vatRate} %
                                 </div>
                                 <div>
-                                    {totals.totalVAT.toFixed(2)} €
+                                    {totals.totalVAT.toFixed(2)} FCFA
                                 </div>
                             </div>
                         )}
@@ -162,7 +162,7 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                                 Total Toutes Taxes Comprises
                             </div>
                             <div className='badge badge-accent'>
-                                {totals.totalTTC.toFixed(2)} €
+                                {totals.totalTTC.toFixed(2)} 
                             </div>
                         </div>
 

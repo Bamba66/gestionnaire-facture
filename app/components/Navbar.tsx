@@ -42,11 +42,9 @@ const Navbar = () => {
         <div className='border-b border-base-300 px-5 md:px-[10%] py-4'>
             <div className='flex justify-between items-center'>
                 <div className='flex items-center'>
-                    <div className='bg-accent-content text-accent  rounded-full p-2'>
-                        <Layers className='h-6 w-6' />
-                    </div>
-                    <span className='ml-3 font-bold text-2xl italic'>
-                        In<span className='text-accent'>Voice</span>
+                    
+                    <span className='ml-3 font-bold text-2xl italic flex items-center gap-2'>
+                        <img src="/images/logo1.jpeg" alt="logo" className="h-16 w-16 object-contain" />Salam Staff<span className='text-accent'> et Décoration</span>
                     </span>
                 </div>
                
