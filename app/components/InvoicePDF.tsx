@@ -65,9 +65,9 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                     <ArrowDownFromLine className="w-4" />
                 </button>
 
-                <div className='p-8' ref={factureRef}>
+                <div ref={factureRef} className="bg-white w-full max-w-5xl mx-auto p-4 sm:p-6 md:p-8">
 
-                    <div className='flex justify-between items-center text-sm'>
+                    <div className="flex flex-col md:flex-row justify-between gap-8 text-sm">
                         <div className='flex flex-col'>
                             <div>
                                 <div className='flex items-center'>
