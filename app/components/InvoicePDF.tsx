@@ -55,35 +55,35 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
     }
 
     return (
-        <div className='mt-4 hidden lg:block'>
-            <div className='border-base-300 border-2 border-dashed rounded-xl p-5'>
+        <div className='mt-4'>
+            <div className='border-base-300 border-2 border-dashed rounded-xl p-3 sm:p-5'>
 
                 <button
                     onClick={handleDownloadPdf}
-                    className='btn btn-sm btn-accent mb4'>
+                    className='btn btn-sm btn-accent mb-4'>
                     Facture PDF
                     <ArrowDownFromLine className="w-4" />
                 </button>
 
-                <div ref={factureRef} className="bg-white w-full max-w-5xl mx-auto p-4 sm:p-6 md:p-8">
+                <div ref={factureRef} className="bg-white w-full max-w-5xl mx-auto p-3 sm:p-6 md:p-8 overflow-x-hidden">
 
-                    <div className="flex flex-col md:flex-row justify-between gap-8 text-sm">
+                    <div className="flex flex-col md:flex-row justify-between gap-6 md:gap-8 text-sm">
                         <div className='flex flex-col'>
                             <div>
                                 <div className='flex items-center'>
 
-                                    <div className='text-accent  p-2'>
-                                        <img src="/images/logo1.jpeg" alt="logo" className="h-16 w-16 object-contain" />
+                                    <div className='text-accent p-2 shrink-0'>
+                                        <img src="/images/logo1.jpeg" alt="logo" className="h-12 w-12 sm:h-16 sm:w-16 object-contain" />
                                     </div>
-                                    <span className='ml-3 font-bold text-1.5xl italic'>
+                                    <span className='ml-3 font-bold text-sm sm:text-1.5xl italic'>
                                         Salam Staff<span className='text-accent'> et Décoration</span>
                                     </span>
                                 </div>
                             </div>
-                            <h1 className='text-7xl font-bold uppercase'>Facture</h1>
+                            <h1 className='text-4xl sm:text-5xl md:text-7xl font-bold uppercase'>Facture</h1>
                         </div>
-                        <div className='text-right uppercase'>
-                            <p className='badge badge-ghost '>
+                        <div className='text-left md:text-right uppercase'>
+                            <p className='badge badge-ghost'>
                                 Facture ° {invoice.id}
                             </p>
                             <p className='my-2'>
@@ -98,16 +98,16 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
 
                     </div>
 
-                    <div className='my-6 flex justify-between'>
+                    <div className='my-6 flex flex-col sm:flex-row justify-between gap-4'>
                         <div>
                             <p className='badge badge-ghost mb-2'>Émetteur</p>
                             <p className='text-sm font-bold italic'>{invoice.issuerName}</p>
-                            <p className='text-sm text-gray-500 w-52 break-words'>{invoice.issuerAddress}</p>
+                            <p className='text-sm text-gray-500 max-w-[13rem] break-words'>{invoice.issuerAddress}</p>
                         </div>
-                        <div className='text-right'>
+                        <div className='sm:text-right'>
                             <p className='badge badge-ghost mb-2'>Client</p>
                             <p className='text-sm font-bold italic'>{invoice.clientName}</p>
-                            <p className='text-sm text-gray-500 w-52 break-words'>{invoice.clientAddress}</p>
+                            <p className='text-sm text-gray-500 max-w-[13rem] break-words sm:ml-auto'>{invoice.clientAddress}</p>
                         </div>
                     </div>
 
@@ -162,7 +162,7 @@ const InvoicePDF: React.FC<FacturePDFProps> = ({ invoice, totals }) => {
                                 Total Toutes Taxes Comprises
                             </div>
                             <div className='badge badge-accent'>
-                                {totals.totalTTC.toFixed(2)} 
+                                {totals.totalTTC.toFixed(2)}
                             </div>
                         </div>
 

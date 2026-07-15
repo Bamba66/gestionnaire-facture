@@ -68,7 +68,7 @@ const InvoiceComponent: React.FC<InvoiceComponentProps> = ({ invoice, index }) =
         }, 0)
 
         const totalVAT = totalHT * (invoice.vatRate / 100);
-        return totalHT +  totalVAT
+        return totalHT + totalVAT
     }
 
 
@@ -76,7 +76,7 @@ const InvoiceComponent: React.FC<InvoiceComponentProps> = ({ invoice, index }) =
 
     return (
         <div className='bg-base-200/90 p-5 rounded-xl space-y-2 shadow'>
-            <div className='flex justify-between items-center w-full'>
+            <div className='flex flex-wrap justify-between items-center gap-2 w-full'>
                 <div>{getStatusBadge(invoice.status)}</div>
                 <Link
                     className='btn btn-accent btn-sm'
@@ -88,16 +88,16 @@ const InvoiceComponent: React.FC<InvoiceComponentProps> = ({ invoice, index }) =
             </div>
 
             <div className='w-full'>
-                <div >
+                <div>
                     <div className='stat-title'>
                         <div className='uppercase text-sm'>FACT-{invoice.id}</div>
                     </div>
                     <div>
-                        <div className='stat-value'>
-                            {calculateTotal().toFixed(2) } FCFA
+                        <div className='stat-value text-2xl sm:text-3xl break-words'>
+                            {calculateTotal().toFixed(2)} FCFA
                         </div>
                     </div>
-                    <div className='stat-desc'>
+                    <div className='stat-desc truncate'>
                        {invoice.name}
                     </div>
                 </div>
